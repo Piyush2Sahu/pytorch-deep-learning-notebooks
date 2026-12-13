@@ -4,6 +4,8 @@ A hands-on collection of Jupyter notebooks for learning deep learning with
 PyTorch. This repository progresses from CUDA setup and basic artificial neural
 networks to convolutional networks, transfer learning, hyperparameter tuning,
 and a recurrent neural network.
+Additional sequence models, including LSTMs and encoder-decoder architectures,
+are planned for upcoming notebook additions.
 
 The projects use practical datasets and explain the core PyTorch workflow:
 preparing data, building model architectures, selecting loss functions and
@@ -21,6 +23,8 @@ optimizers, training models, evaluating predictions, and tuning performance.
 - Tuning CNN architectures
 - Transfer learning with pretrained VGG16
 - Recurrent neural networks (RNNs)
+- LSTM networks *(planned)*
+- Encoder-decoder architectures *(planned)*
 - Text tokenization and vocabulary building
 
 ## Repository Structure
@@ -108,6 +112,12 @@ pretrained model weights.
 4. Move to image models with the CNN and tuned-CNN notebooks.
 5. Explore transfer learning with VGG16.
 6. Finish with the RNN question-and-answer example.
+
+## Upcoming Topics
+
+- Long Short-Term Memory (LSTM) networks
+- Encoder-decoder sequence models
+- Sequence-to-sequence text generation or translation experiments
 
 ## Notes
 
